@@ -27,7 +27,7 @@ I build and run these apps:
 I maintain these projects:
 
 - 💅 [Alejandra](https://github.com/kamadorueda/alejandra)
-  The uncompromising Nix code formatter, now with a linter.
+  Format and lint your Nix code.
   Fast, reliable, and beautiful by default.
   Try it online at [alejandra.kamadorueda.com](https://alejandra.kamadorueda.com).
 - 💻 [Machine](https://github.com/kamadorueda/machine)
